@@ -1,26 +1,21 @@
 # Restart Required to Update: The Honest One-Line Popup
 
-Entry for the Make Fun bounty
+[![Make Fun](https://img.shields.io/badge/Make%20Fun-bounty-000000)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![Rank](https://img.shields.io/badge/rank-live-blue)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![Reward](https://img.shields.io/badge/reward-live-green)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+
+Entry for the make.fun bounty
 `u-bryanphan-restart-required-to-update-the-honest-one-38780de7`
-(https://make.fun/competitions/u-bryanphan-restart-required-to-update-the-honest-one-38780de7).
+(repo: wantorieta15/restart-required-20261212-akun2).
 
-## What it does
-
-`main.py` writes one honest update popup line to `entry.txt` in
-`$MAKEFUN_OUTPUT_DIR` (falling back to `/output`). The joke: the
-popup admits the restart will hit mid screen-share, every tab will
-reopen except the meeting notes, and the unsaved 312-row payroll
-sheet is already in the past tense.
+The entry is one honest popup line, 157 characters, written to
+`entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`, falling
+back to `/output`).
 
 ## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/restart-a2-out python3 main.py
+python3 main.py
 ```
 
-Standard library only. The output file is written directly and
-chmodded to `0644` so the grader can read it.
-
-## License
-
-MIT — see `LICENSE`.
+SPDX-License-Identifier: MIT
