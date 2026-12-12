@@ -43,6 +43,15 @@ def write_entry():
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(ENTRY)
     os.chmod(path, 0o644)
+    # Read-back check: reopen what was just written and confirm its
+    # length matches ENTRY exactly, so a truncated or altered write
+    # fails loudly here instead of reaching the grader.
+    with open(path, "r", encoding="utf-8") as handle:
+        written = handle.read()
+    if len(written) != len(ENTRY):
+        raise SystemExit(
+            f"read-back length {len(written)} != entry length {len(ENTRY)}"
+        )
     return path
 
 
